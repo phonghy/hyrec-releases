@@ -31,9 +31,10 @@ Phát triển bởi **Phong hy** ([phonghy.com](https://phonghy.com)).
 
 ---
 
-## Tải bản chạy ngay (Windows 10/11)
+## Tải chính thức cho Windows 10/11
 
-Tải trực tiếp file `HyREC.exe` tại mục **[Releases](https://github.com/phonghy/hyrec-releases/releases/latest)** — đã đóng gói sẵn FFmpeg, chỉ cần nhấp đúp là sử dụng ngay, không cần cài Python.
+- **Microsoft Store (Khuyên dùng — có chữ ký số Microsoft, không cảnh báo Smart App Control, tự động cập nhật)**: [Tải hyREC trên Microsoft Store](https://apps.microsoft.com/detail/9MTS7RMJV27S)
+- **Bản Portable `.exe` chạy ngay (không cần cài đặt)**: Tải file `HyREC.exe` tại mục **[GitHub Releases](https://github.com/phonghy/hyrec-releases/releases/latest)** — đã đóng gói sẵn FFmpeg, không cần cài Python.
 
 ## Liên hệ & Hỗ trợ
 
